@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Your%20Name&fontSize=60&fontColor=C9A9FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descAlign=50" width="100%"/>
@@ -31,14 +30,14 @@
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ§¬ About Me
+## 🧬 About Me
 
 <img align="right" width="280" src="https://raw.githubusercontent.com/OhanaFly/OhanaFly/main/gopher-reading.gif" />
 
 ```yaml
 whoami:
   name: "Your Name"
-  role: "Software Engineer Â· AI/ML Engineer Â· Full Stack Developer"
+  role: "Software Engineer · AI/ML Engineer · Full Stack Developer"
   focus:
     - Designing distributed, scalable backend systems
     - Building production-grade AI/ML pipelines
@@ -47,17 +46,17 @@ whoami:
   philosophy: "Ship reliable software that solves real problems, at scale."
 ```
 
-I'm a software engineer specializing in building **high-performance, scalable systems** and **AI-driven products**. My work spans distributed backend architecture, applied machine learning, and modern full-stack engineering â€” with a consistent focus on clean design, measurable impact, and production reliability.
+I'm a software engineer specializing in building **high-performance, scalable systems** and **AI-driven products**. My work spans distributed backend architecture, applied machine learning, and modern full-stack engineering — with a consistent focus on clean design, measurable impact, and production reliability.
 
 I approach engineering with a **product mindset**: understanding the "why" behind a system before writing the "how," and optimizing for maintainability as much as performance.
 
-**ðŸŽ¯ Open To:** Software Engineering Roles Â· AI/ML Engineering Â· Full Stack Opportunities Â· Open Source Collaboration Â· Freelance/Contract Work
+**🎯 Open To:** Software Engineering Roles · AI/ML Engineering · Full Stack Opportunities · Open Source Collaboration · Freelance/Contract Work
 
 <br/>
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ› ï¸ Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -83,18 +82,18 @@ I approach engineering with a **product mindset**: understanding the "why" behin
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ¤– AI / ML Expertise
+## 🤖 AI / ML Expertise
 
 <div align="center">
 
 | Domain | Proficiency | Details |
 |---|:---:|---|
-| **Machine Learning** | â­â­â­â­â­ | Supervised/unsupervised learning, model evaluation, feature engineering |
-| **Deep Learning** | â­â­â­â­ | CNNs, RNNs/LSTMs, Transformers, PyTorch & TensorFlow |
-| **NLP** | â­â­â­â­ | Text classification, embeddings, LLM fine-tuning, RAG pipelines |
-| **Computer Vision** | â­â­â­ | Object detection, image segmentation, OpenCV |
-| **MLOps** | â­â­â­â­ | Model serving, CI/CD for ML, experiment tracking, monitoring |
-| **LLM Engineering** | â­â­â­â­ | Prompt engineering, vector databases, agentic workflows, API integration |
+| **Machine Learning** | ⭐⭐⭐⭐⭐ | Supervised/unsupervised learning, model evaluation, feature engineering |
+| **Deep Learning** | ⭐⭐⭐⭐ | CNNs, RNNs/LSTMs, Transformers, PyTorch & TensorFlow |
+| **NLP** | ⭐⭐⭐⭐ | Text classification, embeddings, LLM fine-tuning, RAG pipelines |
+| **Computer Vision** | ⭐⭐⭐ | Object detection, image segmentation, OpenCV |
+| **MLOps** | ⭐⭐⭐⭐ | Model serving, CI/CD for ML, experiment tracking, monitoring |
+| **LLM Engineering** | ⭐⭐⭐⭐ | Prompt engineering, vector databases, agentic workflows, API integration |
 
 </div>
 
@@ -102,17 +101,17 @@ I approach engineering with a **product mindset**: understanding the "why" behin
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸš€ Featured Projects
+## 🚀 Featured Projects
 
 <details>
-<summary><b>ðŸ”¹ gaas â€” Distributed Task Orchestration Platform</b></summary>
+<summary><b>🔹 gaas — Distributed Task Orchestration Platform</b></summary>
 <br/>
 
 A distributed, fault-tolerant task orchestration system designed for high-throughput workload scheduling across microservices.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Go Â· PostgreSQL Â· Redis Â· Docker Â· Kubernetes |
+| **Stack** | Go · PostgreSQL · Redis · Docker · Kubernetes |
 | **Scale** | 50K+ jobs/day, horizontally scalable worker pool |
 | **Performance** | Sub-100ms scheduling latency at p99 |
 | **Security** | JWT auth, RBAC, encrypted job payloads |
@@ -124,14 +123,14 @@ Built to solve orchestration bottlenecks in a microservices environment, this sy
 </details>
 
 <details>
-<summary><b>ðŸ”¹ smart-interview-assistant â€” AI-Powered Interview Preparation Platform</b></summary>
+<summary><b>🔹 smart-interview-assistant — AI-Powered Interview Preparation Platform</b></summary>
 <br/>
 
 An AI-driven assistant that helps candidates practice and prepare for technical interviews with real-time feedback.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | JavaScript Â· Node.js Â· React Â· LLM APIs |
+| **Stack** | JavaScript · Node.js · React · LLM APIs |
 | **Scale** | Multi-session interview simulations |
 | **Performance** | Real-time conversational response generation |
 | **Security** | Session-based auth, sanitized user input |
@@ -143,14 +142,14 @@ Designed to simulate realistic interview scenarios, combining conversational AI 
 </details>
 
 <details>
-<summary><b>ðŸ”¹ Sycora â€” Full Stack Web Application</b></summary>
+<summary><b>🔹 Sycora — Full Stack Web Application</b></summary>
 <br/>
 
 A modern full-stack web application focused on clean UX and a responsive, component-driven front end.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | JavaScript Â· React Â· Node.js Â· REST APIs |
+| **Stack** | JavaScript · React · Node.js · REST APIs |
 | **Scale** | Modular, component-based architecture |
 | **Performance** | Optimized client-side rendering and state management |
 | **Security** | Input validation, secure API request handling |
@@ -165,10 +164,10 @@ Built as a full-stack showcase, emphasizing maintainable component architecture 
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ’¼ Experience
+## 💼 Experience
 
 ### Software Engineer
-**Company Name** Â· *Jan 2024 â€“ Present*
+**Company Name** · *Jan 2024 – Present*
 
 Building and maintaining core backend services and AI-integrated features for a production SaaS platform.
 
@@ -182,7 +181,7 @@ Building and maintaining core backend services and AI-integrated features for a 
 <br/>
 
 ### Software Engineering Intern
-**Company Name** Â· *May 2023 â€“ Aug 2023*
+**Company Name** · *May 2023 – Aug 2023*
 
 Contributed to full-stack feature development and internal tooling.
 
@@ -196,16 +195,16 @@ Contributed to full-stack feature development and internal tooling.
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ† Achievements
+## 🏆 Achievements
 
 <div align="center">
 
 | Recognition | Details |
 |---|---|
-| ðŸ¥‡ Hackathon Winner | 1st Place, National Level AI Hackathon 2024 |
-| ðŸŽ“ Academic Excellence | Top 5% of graduating class, CS Department |
-| ðŸ“ Open Source | 500+ GitHub contributions, maintainer of 2 public repos |
-| ðŸŒŸ Recognition | Featured contributor, Company Name Engineering Blog |
+| 🥇 Hackathon Winner | 1st Place, National Level AI Hackathon 2024 |
+| 🎓 Academic Excellence | Top 5% of graduating class, CS Department |
+| 📝 Open Source | 500+ GitHub contributions, maintainer of 2 public repos |
+| 🌟 Recognition | Featured contributor, Company Name Engineering Blog |
 
 </div>
 
@@ -213,7 +212,7 @@ Contributed to full-stack feature development and internal tooling.
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ“œ Certifications
+## 📜 Certifications
 
 **AWS**
 
@@ -237,7 +236,7 @@ Contributed to full-stack feature development and internal tooling.
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ’» Coding Profiles
+## 💻 Coding Profiles
 
 <div align="center">
 
@@ -252,7 +251,7 @@ Contributed to full-stack feature development and internal tooling.
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ“Š GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -267,7 +266,7 @@ Contributed to full-stack feature development and internal tooling.
 
 <br/>
 
-## ðŸ… GitHub Trophies
+## 🏅 GitHub Trophies
 
 <div align="center">
 
@@ -279,7 +278,7 @@ Contributed to full-stack feature development and internal tooling.
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ“ˆ Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -289,7 +288,7 @@ Contributed to full-stack feature development and internal tooling.
 
 <br/>
 
-## ðŸ Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -301,7 +300,7 @@ Contributed to full-stack feature development and internal tooling.
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸŽ¯ Current Focus
+## 🎯 Current Focus
 
 ```yaml
 current_focus:
@@ -324,7 +323,7 @@ current_focus:
 
 ![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-## ðŸ¤ Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -341,7 +340,7 @@ current_focus:
 
 <div align="center">
 
-*"Code is the closest thing we have to magic â€” write it with intention."*
+*"Code is the closest thing we have to magic — write it with intention."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=150&section=footer" width="100%"/>
 
